@@ -1,0 +1,8 @@
+# Marcador do ai-memory (https://github.com/akitaonrails/ai-memory)
+# Agrupa as memórias deste repo e permite consultar decisões de outros projetos.
+workspace = "william"
+project = "gerenciador_projeto"
+
+[recall]
+# memory_query sem escopo explícito busca em todos os projetos do workspace.
+default_global = "true"
